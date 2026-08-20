@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+p{
+      color: rgba(56, 54, 54, 0.822);
+
+}
+
+
+#snack{
+    padding: 80px;
+    text-align: center;
+    background-color: #fff4e6;
+    margin-bottom: 40px;
+}
+
+#snack h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#snack p{
+    font-size: 16px;
+     color: rgba(56, 54, 54, 0.822);
+     /* margin-bottom: 70px; */
+}
+
+.snack-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.snack-card img{
+     width: 90%;
+    height: 150px;
+    object-fit: cover;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.snack-card{
+     background-color: #fff;
+    width: 280px;
+    border-radius: 15px;
+    height: 400px;
+    padding: 2px;
+    transition: 1s;
+    box-shadow: 2px 8px 8px grey;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.snack-card h3, p{
+    padding: 0 15px;
+}
+
+.snack-card h3{
+    color: #cc4343;
+    margin-bottom: 20px;
+}
+
+.snack-card p{
+    font-size: 10px;
+    margin: 0;
+}
+
+.snik{
+    display: flex;
+    gap: 2rem;
+    padding: 15px;
+    color: grey;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: 10px;
+    text-align: left;
+    margin-right: 50px;
+}
+
+.snack-card a{
+     background-color: gold;
+     padding: 6px 6px;
+    transition: 1s;
+    box-shadow: 3px 4px 5px #800b;
+    border-radius: 15px;
+    color: black
+}
+
+.snack-card:hover{
+    transform: scale(1.08);
+}

@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+p{
+      color: rgba(56, 54, 54, 0.822);
+
+}
+#testimonial{
+    background-color: rgb(184, 169, 184);
+    padding: 50px;
+
+}
+
+#testimonial h2, .sub{
+    text-align: center;
+}
+
+.test-contain{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px;
+    gap: 2rem;
+    justify-content: center;
+}
+
+img{
+    display: block;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 70px;
+}
+
+.card{
+    background-color: #ffd;
+    height: 300px;
+    padding: 10px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 5px 5px 1px #f3efef2a;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.star{
+    color: gold;
+    margin-bottom: 30px;
+}
+
+h4{
+    color: black;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+figure{
+    display: flex;
+    gap: 15px;
+    
+}
+
+figcaption{
+    margin-bottom: 3px;
+    font-size: 15px;
+    color: rgb(245, 172, 172);
+}
+
+figure p{
+    font-size: 15px;
+    margin-bottom: 4px;
+
+}
+
+.good{
+    margin: 40px 0;
+}
+
+.verification{
+    background-color: rgb(68, 233, 68);
+    padding: 1px 9px;
+    border-radius: 15px;
+    
+}
